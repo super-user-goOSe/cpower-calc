@@ -1,18 +1,28 @@
-# compat-calc
-A very powerful calculator built to work on old devices, legacy browsers and E-ink readers. Either download it to run it offline, or open [this](https://) link to use it online. If you are looking for a modern version of this, go to [this](https://github.com/super-user-goOSe/mpower-calc) repo I made. (It's the same thing as this, except it looks nicer and is not as compatible with old devices). 
+# compat-calc introduction.
+A very powerful calculator built to work on old devices, legacy browsers and E-ink readers. It is built using very old JavaScript and should be compatible with devices that use ES1 JS or newer. Either download it to run it offline, or open [this](https://) link to use it online. If you are looking for a modern version of this, go to [this](https://github.com/super-user-goOSe/mpower-calc) repo I made. (It's the same thing as this, except it looks nicer and is not as compatible with old devices). 
+
+The HTML file is known to be compatible with:
+- Amazon Kindle's or other E-Readers that support web browsing.
+- Old browsers like Internet Explorer.
+- Old devices (Like old phones or computers).
+- ES3 JS (Or newer) devices.
+You can also download it in other formats too! (Listed below)
 
 # Usage
 ## Downloading:
 - Opening compat-calc is pretty easy, all you have to do is download the HTML file from the [releases page](https://github.com/super-user-goOSe/compat-calc/releases) and then run it.
 - Alternatively, download the project as a zip file buy clicking the green "Code" button at the top of [this page](https://github.com/super-user-goOSe/compat-calc) and clicking "Download Zip". Once you have downloaded the source, extract it and open calculator.html.
 - If you want, you can also install the packaged and compiled versions from the [releases page](https://github.com/super-user-goOSe/compat-calc/releases). It includes:
-  - APK (Android package file) to install as an app on android.
-  - IPA (iOS App Store Package) to run as an app on iOS
-  - exe (x86_64/32 and ARM_64/32) (Executable) to run as an executable on Windows.
-  - 
+  - APK (Android package file) to install as an app on android down to Android 1.0.
+  - IPA (iOS App Store Package) to run as an app on iOS.
+  - exe (x86_64/32 and ARM_64/32) (Executable) to run as an executable on Windows. Optional installer to install this app on windows.
+  - AppImage (A portable Linux app) to run on most Linux desktops in portable mode.
+  - Flatpak (Installer) to install this app on most Linux desktops.
+  
   Don't know what architecture you have?
     - On Linux, run `uname -m` and if it returns "x86_64" - then you're using x64, and if it returns "i686" or "i386" then you are using x32. If it returns aarch64 or arm64 - you are using ARM64 architecture, and if it returns "armv7l" or "armv6l" then you are using ARM32.
     - On windows, you can check by going to Settings > System > About > System type or open powershell and run `$env:PROCESSOR_ARCHITECTURE`. If it returns "AMD64" - then you have an x64 processor, and if it returns x86, then you have a x32 processor. If it returns ARM64 - then you have an ARM64 processor, and if it returns ARM, you have an ARM32 processor.
+    - Most, if not all phones and tables use an ARM processor (Most phones from 2013 and onward are 64 bit.)
 
 ## How to use
 ### Basics:
@@ -73,7 +83,7 @@ For example - if you have the number `5` in your output, M+ will add it to memor
 
 #### SHIFT mode:
 You can press the shift button or hold shift on your keyboard to toggle shift mode, shift mode just changes some buttons to other functions.
-- a/b is used for fractions.
+- frac(a/b) is used for displaying in fractions. Any number you want outside the fraction goes before or after the colons (:). e.g. 1:frac(4/5): + 6 is 1 4/5 + 6 = 7 4/5.
 - ; is used in functions as the argument separator. For example, if you use round(12.345;2) then ; separates the number you are rounding from how many decimal places you want it rounded to.
 - : is used to separate regular functions or numbers from special functions such as Ans/memory from an indexed list or recurring decimals.
 - arcsin/arccos/arctan is covered in the table above.
@@ -95,6 +105,7 @@ You can press the shift button or hold shift on your keyboard to toggle shift mo
 - Type todeg# or torad# and hit enter to covert between degrees and radius mode.
 - Press ESC to activate AC.
 - Press Backspace to activate DEL.
+- To type a fraction, type :frac(a/b):. The fraction goes inside the parenthesis and any numbers you want outside the fraction go before or after the colons (:)
 - To use percentage, type how much percentage you want to calculate and then of what number. you can use a%b, a%(b) or a% of b
 - Type sin()/cos()/tan() to use sin/cos/tan (put your argument(s) inside the parenthesis).
 - Type asin()/acos()/atan() to use sin^-1/cos^-1/tan^-1 (put your argument(s) inside the parenthesis).
@@ -128,33 +139,308 @@ You can press the shift button or hold shift on your keyboard to toggle shift mo
 
 ### Using algebra calculator:
 
-The algebra calculator is designed for working with expressions containing variables, as well as solving and rearranging equations.
-- Type your algebraic expression into the input box. The tools below it will use whatever is in the box.
-- You can use letters as variables, such as x, y and a.
-- Use ^ for powers. For example, x^2 means x squared.
-- You can use brackets to group expressions. For example, 3(x+2) means 3 multiplied by everything inside the brackets.
-- Use = to create an equation. For example, 3x+3=2x-1.
-- You can use multiple variables in the same expression.
+The Algebra calculator is designed for simplifying expressions, working with variables, solving equations, rearranging formulas and performing polynomial operations.
 
-### Equation solving and rearranging:
+Unlike the Scientific calculator, the Algebra calculator works symbolically. This means it can manipulate variables such as `x`, `y`, `a` and `b` without needing to know their numerical values.
 
-The equation solver can find the value of a selected variable or rearrange an equation to make a particular variable the subject.
+### Basics:
+
+- Enter your expression in the input box above the keypad.
+- The answer or simplified expression appears in the display above it.
+- You can use the on-screen keypad or type using a physical keyboard.
+- `AC` clears the current input and answer.
+- `DEL` deletes the character immediately before the caret.
+- `=` simplifies the current expression.
+- Parentheses can be used to group expressions or exexcuted to expand factorised expressions.
+- Use `^` to enter powers.
+- Use `*` for explicit multiplication and `/` for division.
+- Multiplication can also be implicit, so `3x` means `3 * x`.
+
+The calculator supports like-term collection, brackets, distribution, multiple variables, whole-number powers and division by constants or monomials.
+
+### Algebra keypad buttons:
+
+| Button | What it does | Example |
+|---|---|---|
+| AC | Clears the expression and answer. | Clears `3x + 2x` |
+| DEL | Deletes the character before the caret. | Removes the final character |
+| `(` | Inserts an opening bracket. | `(x + 2)` |
+| `)` | Inserts a closing bracket. | `(x + 2)` |
+| x^y | Inserts exponentiation. | `x^2` |
+| 0–9 | Inserts a number. | `12x` |
+| `a` | Inserts variable `a`. | `3a + 2` |
+| `b` | Inserts variable `b`. | `a + 2b` |
+| `x` | Inserts variable `x`. | `3x + 5` |
+| `y` | Inserts variable `y`. | `x + 2y` |
+| `.` | Inserts a decimal point. | `2.5x` |
+| `/` | Divides expressions. | `x/2` |
+| `*` | Multiplies expressions. | `3*x` |
+| `+` | Adds expressions. | `3x + 2x` |
+| `-` | Subtracts expressions. | `5x - 2x` |
+| `=` | Simplifies the expression. | `3x + 2x` → `5x` |
+
+You can also type other variable names directly using a physical keyboard - however there are only a few common letters on the keypad. This is because fitting in the whole alphabet would make the calculator too crammed and small, I decided to leave it at common algebraic letters.
+
+### Simplifying expressions:
+
+The simplifier collects like terms and performs supported algebraic operations.
+
+**Combining like terms**
+
+Terms containing the same variables and powers can be combined.
+
+```text
+3x + 2x
+```
+
+Result:
+
+```text
+5x
+```
+
+Another example:
+
+```text
+3a + 2b + 4a - b
+```
+
+Result:
+
+```text
+7a + b
+```
+
+**Expanding brackets**
+
+The calculator can distribute multiplication across brackets.
+
+```text
+3(x + 2)
+```
+
+Result:
+
+```text
+3x + 6
+```
+
+You can also expand multiple brackets:
+
+```text
+(x + 2)(x + 3)
+```
+
+Result:
+
+```text
+x^2 + 5x + 6
+```
+
+**Powers**
+
+Whole-number powers are supported.
+
+```text
+(x + 2)^2
+```
+
+Result:
+
+```text
+x^2 + 4x + 4
+```
+
+**Division**
+
+Division by constants and supported monomials is available.
+
+```text
+6x^2 / 3x
+```
+
+Result:
+
+```text
+2x
+```
+
+### Equation solver and rearranger:
+
+The Equation solver and rearranger allows you to solve an equation for a selected variable.
+
+1. Enter an equation in the main Algebra input box.
+2. Enter the variable you want to solve for in the **Solve for** field.
+3. Press **Solve / rearrange**.
+4. The result appears underneath the solver.
+
+The solver handles equations that are linear in the selected variable. Other variables can remain in the resulting expression.
+
+**Example 1 — Solving for x**
+
+Input:
+
+```text
+3x + 3 = 2x - 1
+```
+
+Solve for:
+
+```text
+x
+```
+
+Result:
+
+```text
+x = -4
+```
+
+**Example 2 — Rearranging a formula**
+
+Input:
+
+```text
+3x = a + 5
+```
+
+Solve for:
+
+```text
+x
+```
+
+Result:
+
+```text
+x = (a + 5) / 3
+```
+
+**Example 3 — Making another variable the subject**
+
+Input:
+
+```text
+3x = a + 5
+```
+
+Solve for:
+
+```text
+a
+```
+
+Result:
+
+```text
+a = 3x - 5
+```
+
+This can be useful when rearranging mathematical and scientific formulas.
+
+The solver currently handles linear equations in the selected variable. It does not solve arbitrary nonlinear equations.
+
+### Linear equation solver:
+
+The separate Linear equation solver solves equations in the form:
+
+```text
+ax + b = 0
+```
+
+There are two input fields:
+
+| Field | Meaning |
+|---|---|
+| a | Coefficient multiplying x |
+| b | Constant term |
+
+Press **Solve linear** to calculate the value of x.
 
 For example:
 
-| Equation | Variable to solve for | Result |
-|---|---|---|
-| `3x+3=2x-1` | `x` | `x=-4` |
-| `3x=a+5` | `x` | `x=(a+5)/3` |
-| `3x=a+5` | `a` | `a=3x-5` |
+```text
+a = 2
+b = 6
+```
 
-This is useful when you have a formula containing multiple variables and want to rearrange it.
+This represents:
 
-#### Advanced polynomial tools:
+```text
+2x + 6 = 0
+```
 
-The advanced polynomial tools let you perform operations on algebraic expressions.
+Result:
 
-**Differentiation**
+```text
+x = -3
+```
+
+The calculator also checks special cases:
+
+- If both coefficients are zero, every value of x is a solution.
+- If `a` is zero but `b` is not, there is no solution.
+- Otherwise, it calculates `x = -b/a`.
+
+### Quadratic equation solver:
+
+The Quadratic equation solver solves equations in the form:
+
+```text
+ax^2 + bx + c = 0
+```
+
+It contains three input fields:
+
+| Field | Meaning |
+|---|---|
+| a | Coefficient of x squared |
+| b | Coefficient of x |
+| c | Constant term |
+
+Press **Solve quadratic** to calculate the roots.
+
+For example:
+
+```text
+a = 1
+b = -5
+c = 6
+```
+
+Represents:
+
+```text
+x^2 - 5x + 6 = 0
+```
+
+Result:
+
+```text
+x1 = 3
+x2 = 2
+```
+
+The calculator supports real and complex roots.
+
+When the discriminant is negative, it displays the roots using the imaginary number `i`.
+
+The quadratic solver also handles cases where the equation reduces to a linear equation.
+
+### Advanced polynomial tools:
+
+The Advanced polynomial tools allow you to perform operations on the expression currently entered in the main Algebra input box.
+
+They contain two fields:
+
+| Field | Purpose |
+|---|---|
+| Variable | The variable to differentiate, integrate, factor or substitute |
+| Value | The numerical value used by Substitute |
+
+For the examples below, set **Variable** to `x`.
+
+**Differentiate**
 
 Differentiation calculates the derivative of an expression.
 
@@ -163,10 +449,23 @@ For example:
 ```text
 Expression: 3x^2 + 2x - 5
 Variable: x
-Result: 6x + 2
 ```
 
-**Integration**
+Press **Differentiate**.
+
+Result:
+
+```text
+6x + 2
+```
+
+The calculator applies the power rule:
+
+```text
+d/dx (x^n) = n*x^(n-1)
+```
+
+**Integrate**
 
 Integration calculates the indefinite integral of an expression.
 
@@ -175,34 +474,64 @@ For example:
 ```text
 Expression: 3x^2 + 2x - 5
 Variable: x
-Result: x^3 + x^2 - 5x + C
+```
+
+Press **Integrate**.
+
+Result:
+
+```text
+x^3 + x^2 - 5x + C
 ```
 
 `C` represents the integration constant.
 
-**Factorization**
+**Factor**
 
-Factorization rewrites an expression as a product of simpler expressions.
+Factorisation rewrites an expression as a product of simpler expressions.
 
 For example:
 
 ```text
 Expression: x^2 - 5x + 6
 Variable: x
-Result: (x - 3)(x - 2)
+```
+
+Press **Factor**.
+
+Result:
+
+```text
+(x - 3)(x - 2)
 ```
 
 Another example:
 
 ```text
 Expression: 6x^2 + 9x
-Variable: x
-Result: 3x(2x + 3)
 ```
 
-**Substitution**
+Result:
 
-Substitution replaces a variable with a value and calculates the result.
+```text
+3x(2x + 3)
+```
+
+When you factorise an expression, it always puts the highest powers first, so
+```text
+3x + 6 + 9x^2
+```
+factorises to:
+
+```text
+3(3x^2 + x + 2)
+```
+
+The factor tool supports common-factor extraction and supported quadratic factorisation over real rational factors. It cannot necessarily factor every polynomial.
+
+**Substitute**
+
+Substitution replaces a variable with a numerical value and evaluates the expression.
 
 For example:
 
@@ -210,7 +539,14 @@ For example:
 Expression: 3x^2 + 2x - 5
 Variable: x
 Value: 2
-Result: 11
+```
+
+Press **Substitute**.
+
+Result:
+
+```text
+11
 ```
 
 Because:
@@ -220,6 +556,16 @@ Because:
 = 12 + 4 - 5
 = 11
 ```
+
+### Important notes:
+
+- The main `=` button simplifies an expression; it does not automatically solve an equation. Use **Solve / rearrange** for that.
+- The equation solver currently handles equations linear in the selected variable.
+- The Linear and Quadratic solvers are separate tools with their own coefficient fields.
+- Advanced polynomial tools operate on supported polynomial expressions, not arbitrary functions such as trigonometric or logarithmic expressions.
+- Use whole-number powers when expanding and differentiating polynomial expressions.
+- The Variable field determines which variable is used by the advanced tools.
+- The Value field is used only by Substitute.
 
 ### Using time calculator:
 
@@ -648,3 +994,975 @@ This is useful when you want to use a converted value in another mathematical ex
 - The calculator uses JavaScript numeric arithmetic internally, so extremely precise values are ultimately limited by floating-point precision.
 - Time calculations are based on durations, not calendar dates, time zones or daylight-saving changes.
 - You cannot raise a unit of time to a power using another unit of time. e.g. 2min^2min will error. You can however do 2min^2.
+
+
+### Using ratio calculator:
+
+The Ratio calculator is designed to work with ratios containing two or more components.
+
+It can simplify ratios, perform arithmetic, calculate percentages, scale ratios, compare ratios and calculate the shares represented by each component.
+
+Examples of valid ratios include:
+
+```text
+2:3
+4:6:8
+1:2:3:4
+```
+
+You can use the on-screen keypad or type expressions using a physical keyboard.
+
+### Basics:
+
+- Enter a ratio expression in the input box above the keypad.
+- The result appears in the display underneath.
+- Ratios use `:` to separate their components.
+- Parentheses can be used to group expressions.
+- Spaces are ignored.
+- `AC` clears the current expression and resets the current ratio answer.
+- `DEL` deletes the character before the caret.
+- `Ans` inserts the previous ratio answer, replacing the current expression.
+- `=` executes the expression.
+
+By default, ratio results are simplified. The Scale tool is an exception: it deliberately displays the actual scaled component values so that the requested scale is not lost.
+
+### Ratio keypad buttons:
+
+| Button | What it does | Example |
+|---|---|---|
+| AC | Clears the current expression and answer. | Clears `2:3:4` |
+| DEL | Deletes the character before the caret. | Removes the last character |
+| Ans | Inserts the previous ratio answer. | `Ans * 2` |
+| `(` | Inserts an opening parenthesis. | `(2:3:4)` |
+| `)` | Inserts a closing parenthesis. | `(2:3:4)` |
+| 0–9 | Inserts numbers. | `2:3:4` |
+| `:` | Separates ratio components. | `2:3:4` |
+| `/` | Divides values or ratios. | `(2:3)/(4:5)` |
+| `*` | Multiplies values or ratios. | `(2:3)*(4:5)` |
+| `+` | Adds values or ratios. | `2:3 + 1:6` |
+| `-` | Subtracts values or ratios. | `2:3 - 1:6` |
+| `%` | Inserts percentage-of syntax. | `65% of 100` |
+| `;` | Separates function arguments. | `avg(1;2;3)` |
+| Power | Inserts exponentiation. | `(2:3:4)^2` |
+| `=` | Executes the ratio calculation. | Calculates the current input |
+
+### Simplifying ratios:
+
+The calculator automatically simplifies ratio results.
+
+For example:
+
+```text
+4:6:8
+```
+
+Produces:
+
+```text
+2 : 3 : 4
+```
+
+This is because every component can be divided by the same factor.
+
+Another example:
+
+```text
+12:18
+```
+
+Produces:
+
+```text
+2 : 3
+```
+
+Simplification does not change the proportions represented by the ratio.
+
+### Ratio arithmetic:
+
+The calculator supports addition, subtraction, multiplication and division.
+
+Two-part ratios are treated as fractions when performing arithmetic. This means normal fraction arithmetic is used.
+
+For example:
+
+**Addition**
+
+```text
+2:3 + 1:6
+```
+
+This is equivalent to:
+
+```text
+2/3 + 1/6
+```
+
+Result:
+
+```text
+5 : 6
+```
+
+**Subtraction**
+
+```text
+2:3 - 1:6
+```
+
+Result:
+
+```text
+1 : 2
+```
+
+**Multiplication**
+
+```text
+(2:3) * (4:5)
+```
+
+This is equivalent to:
+
+```text
+2/3 * 4/5
+```
+
+Result:
+
+```text
+8 : 15
+```
+
+**Division**
+
+```text
+(2:3) / (4:5)
+```
+
+This is equivalent to:
+
+```text
+2/3 ÷ 4/5
+```
+
+Result:
+
+```text
+10 : 12
+```
+
+Which simplifies to:
+
+```text
+5 : 6
+```
+
+### Multi-part ratio arithmetic:
+
+Ratios containing three or more components support component-wise arithmetic.
+
+For example:
+
+```text
+(2:3:4) + (4:5:6)
+```
+
+First, each matching component is added:
+
+```text
+6:8:10
+```
+
+The result is then simplified:
+
+```text
+3:4:5
+```
+
+Subtraction, multiplication and division also operate component by component when both ratios have matching numbers of components.
+
+For example:
+
+```text
+(2:3:4)^2
+```
+
+Produces:
+
+```text
+4:9:16
+```
+
+Another example:
+
+```text
+(2:3:4)^3
+```
+
+Produces:
+
+```text
+8:27:64
+```
+
+The number of components must match when performing operations between two multi-part ratios.
+
+### Scaling ratios:
+
+The **Scale** button allows you to change the actual values in a ratio while preserving its proportions.
+
+When you press Scale, a dialog opens with two fields:
+
+| Field | What to enter |
+|---|---|
+| Original ratio | The ratio you want to scale |
+| New first part | The value you want the first component to become |
+
+The calculator works out the required scale factor and applies it to every component.
+
+For example:
+
+```text
+Original ratio: 2:3:4
+New first part: 10
+```
+
+The scale factor is:
+
+```text
+10 / 2 = 5
+```
+
+Each component is multiplied by 5.
+
+Result:
+
+```text
+10 : 15 : 20
+```
+
+**Important:** The Scale tool deliberately does not simplify the result. Otherwise, the calculator would simply turn `10:15:20` back into `2:3:4`, hiding the actual scaled values.
+
+You cannot scale a ratio to an all-zero result because that would no longer represent a valid ratio.
+
+### Shares:
+
+The **Shares** button calculates the percentage represented by each component of a ratio.
+
+It works by dividing each component by the sum of all components and multiplying by 100.
+
+For example:
+
+```text
+2:3:5
+```
+
+The total is:
+
+```text
+2 + 3 + 5 = 10
+```
+
+The shares are:
+
+| Component | Calculation | Share |
+|---|---|---:|
+| 2 | 2 / 10 × 100 | 20% |
+| 3 | 3 / 10 × 100 | 30% |
+| 5 | 5 / 10 × 100 | 50% |
+
+Result:
+
+```text
+20% | 30% | 50%
+```
+
+This is useful for splitting quantities, calculating proportions and understanding how much of a total each component represents.
+
+Shares cannot be calculated if all components add up to zero.
+
+### Comparing ratios:
+
+The **Compare** button checks whether two ratios are equivalent.
+
+When you press it, a dialog opens asking for two ratios.
+
+For example:
+
+```text
+First ratio: 2:3:4
+Second ratio: 4:6:8
+```
+
+Both ratios simplify to:
+
+```text
+2:3:4
+```
+
+Result:
+
+```text
+Equivalent ratios
+```
+
+Another example:
+
+```text
+First ratio: 2:3
+Second ratio: 3:4
+```
+
+These do not simplify to the same ratio, so the result is:
+
+```text
+Different ratios
+```
+
+### Additional functions:
+
+The Ratio calculator supports several functions that can be entered using the keypad or by typing.
+
+Function arguments are separated using `;`.
+
+**Reciprocal — recip()**
+
+Calculates the reciprocal of a ratio.
+
+For a two-part ratio, this swaps the numerator and denominator.
+
+```text
+recip(2:3)
+```
+
+Result:
+
+```text
+3:2
+```
+
+For a multi-part ratio, it calculates the reciprocal of every component and then simplifies the result.
+
+```text
+recip(2:3:4)
+```
+
+Result:
+
+```text
+6:4:3
+```
+
+A ratio containing a zero component cannot have its reciprocal calculated.
+
+**Average — avg()**
+
+Calculates the average of multiple numerical values.
+
+```text
+avg(1;2;3)
+```
+
+Result:
+
+```text
+2:1
+```
+
+Scalar results are displayed as fractions in ratio format.
+
+**Sum — sum()**
+
+Adds multiple numerical values.
+
+```text
+sum(1;2;3)
+```
+
+Result:
+
+```text
+6:1
+```
+
+**Percentage — % of**
+
+The percentage button inserts percentage-of syntax.
+
+For example:
+
+```text
+65% of 100
+```
+
+Calculates 65 percent of 100.
+
+Result:
+
+```text
+65:1
+```
+
+The result is displayed in ratio form.
+
+You can also use the `percent()` function with two arguments:
+
+```text
+percent(25;200)
+```
+
+This calculates what percentage 25 is of 200.
+
+### Ratio powers:
+
+The Power button inserts `^`.
+
+For multi-part ratios, the exponent is applied to every component.
+
+For example:
+
+```text
+(2:3:4)^2
+```
+
+Result:
+
+```text
+4:9:16
+```
+
+Fractional powers are also supported when the resulting components are valid.
+
+For example:
+
+```text
+(4:9)^0.5
+```
+
+Result:
+
+```text
+2:3
+```
+
+### Notes:
+
+- Ratio components are separated using colons.
+- Function arguments are separated using semicolons.
+- Two-part ratios behave like fractions during arithmetic.
+- Multi-part ratios support component-wise arithmetic when their lengths match.
+- Ordinary ratio results are simplified automatically.
+- The Scale tool intentionally displays the unsimplified component values.
+- Shares require a non-zero total.
+- Reciprocal operations cannot contain zero components.
+- Division by zero is not allowed.
+- `Ans` stores the last ratio result, whether it is a ratio or a scalar.
+
+
+### Using probability calculator:
+
+The Probability calculator is designed to calculate probabilities, analyse events, solve counting problems and work with common probability distributions.
+
+It includes tools for:
+
+- Single-event probability
+- Two-event probability
+- Conditional probability
+- Bayes' theorem
+- Permutations and combinations
+- Binomial distribution
+- Normal distribution
+- Poisson distribution
+
+Unlike the Scientific calculator, the Probability calculator uses dedicated input fields for each calculation. Enter the required values, then press the corresponding Calculate button.
+
+You can enter probabilities as decimals between 0 and 1, or as percentages. For example, `0.25` and `25%` represent the same probability.
+
+#### Undo and Redo:
+
+The Probability calculator has Undo and Redo buttons.
+
+These restore the previous values entered into its fields. They also work with Ctrl+Z and Ctrl+Y.
+
+### Single event:
+
+The Single event calculator works with the probability of one event happening.
+
+It calculates:
+
+- P(A): The probability that event A happens.
+- P(not A): The probability that event A does not happen.
+- Odds in favour: The ratio of the probability of A happening to it not happening.
+- Odds against: The ratio of the probability of A not happening to it happening.
+
+There is one input field:
+
+| Field | Meaning |
+|---|---|
+| P(A) | Probability of event A happening |
+
+Enter a probability between 0 and 1, or a percentage between 0% and 100%.
+
+**Example:**
+
+```text
+P(A) = 25%
+```
+
+Result:
+
+```text
+P(A) = 25%
+P(not A) = 75%
+Odds in favour = 1:3
+Odds against = 3:1
+```
+
+The probability of an event and its complement must always add up to 1 (or 100%).
+
+Mathematically:
+
+```text
+P(not A) = 1 - P(A)
+```
+
+For example, if the probability of rain is 30%, the probability of no rain is 70%.
+
+### Two events:
+
+The Two events calculator works with two events, A and B.
+
+It calculates their intersection, union and conditional probabilities.
+
+There are three input fields:
+
+| Field | Meaning |
+|---|---|
+| P(A) | Probability of event A |
+| P(B) | Probability of event B |
+| P(A and B) | Probability that both A and B happen |
+
+The calculator returns:
+
+| Result | Meaning |
+|---|---|
+| P(A and B) | Probability that both events happen |
+| P(A or B) | Probability that at least one event happens |
+| P(A \| B) | Probability of A happening, given that B has happened |
+| P(B \| A) | Probability of B happening, given that A has happened |
+
+**Example:**
+
+Suppose:
+
+```text
+P(A) = 0.4
+P(B) = 0.3
+P(A and B) = 0.12
+```
+
+The calculator produces:
+
+```text
+P(A and B) = 12%
+P(A or B) = 58%
+P(A | B) = 40%
+P(B | A) = 30%
+```
+
+The union is calculated using:
+
+```text
+P(A or B) = P(A) + P(B) - P(A and B)
+```
+
+The conditional probabilities are:
+
+```text
+P(A | B) = P(A and B) / P(B)
+
+P(B | A) = P(A and B) / P(A)
+```
+
+The intersection must be mathematically possible for the two event probabilities. For example, P(A and B) cannot be greater than either P(A) or P(B).
+
+If the probability of the condition is zero, the corresponding conditional probability is undefined.
+
+### Bayes' theorem:
+
+Bayes' theorem allows you to calculate the probability of an event using evidence that has been observed.
+
+It is particularly useful when you know how likely some evidence is under different circumstances, and want to work backwards to determine which circumstance is more likely.
+
+There are three input fields:
+
+| Field | Meaning |
+|---|---|
+| P(A) prior | Initial probability of event A |
+| P(B \| A) | Probability of observing B when A is true |
+| P(B \| not A) | Probability of observing B when A is false |
+
+The calculator returns:
+
+- P(B): Overall probability of observing the evidence.
+- P(A \| B): Updated probability of A after observing B.
+
+**Example:**
+
+Imagine a medical test:
+
+```text
+P(A) = 0.01
+P(B | A) = 0.95
+P(B | not A) = 0.05
+```
+
+This means:
+
+- 1% prior probability of the condition.
+- 95% probability of a positive test when the condition is present.
+- 5% probability of a positive test when the condition is absent.
+
+Result:
+
+```text
+P(B) = 5.9%
+P(A | B) = 16.1016949153%
+```
+
+Even though the test is 95% sensitive, a positive result gives a probability of approximately 16.1% in this example. This happens because the initial probability of the condition is very small.
+
+The formula used is:
+
+```text
+P(A | B) =
+[P(B | A) * P(A)] / P(B)
+```
+
+Where:
+
+```text
+P(B) = P(B | A) * P(A)
+     + P(B | not A) * P(not A)
+```
+
+### Permutations and combinations:
+
+This calculator works with arrangements and selections.
+
+It has two input fields:
+
+| Field | Meaning |
+|---|---|
+| n | Total number of available items |
+| r | Number of items selected |
+
+It calculates three values:
+
+**Permutations — nPr**
+
+Permutations count the number of ways to select and arrange items when order matters.
+
+For example, if you have 10 different items and want to arrange 3 of them, changing the order creates a different arrangement.
+
+Formula:
+
+```text
+nPr = n! / (n-r)!
+```
+
+**Combinations — nCr**
+
+Combinations count the number of ways to select items when order does not matter.
+
+For example, choosing Alice, Bob and Charlie is the same selection as choosing Charlie, Alice and Bob.
+
+Formula:
+
+```text
+nCr = n! / (r! * (n-r)!)
+```
+
+**Factorial — n!**
+
+Factorial multiplies every positive integer from 1 up to n.
+
+For example:
+
+```text
+5! = 5 * 4 * 3 * 2 * 1
+   = 120
+```
+
+**Example:**
+
+```text
+n = 10
+r = 3
+```
+
+Result:
+
+```text
+nPr = 720
+nCr = 120
+n! = 3628800
+```
+
+The calculator requires non-negative whole numbers and r cannot be greater than n. The factorial-based calculation currently supports n up to 170.
+
+### Binomial distribution:
+
+The Binomial distribution calculates the probability of getting a certain number of successes in a fixed number of independent trials.
+
+Each trial must have two possible outcomes:
+
+- Success
+- Failure
+
+The probability of success must remain the same for every trial.
+
+There are three input fields:
+
+| Field | Meaning |
+|---|---|
+| Trials (n) | Number of independent trials |
+| Success probability (p) | Probability of success on each trial |
+| Successes (k) | Number of successes being investigated |
+
+The calculator returns:
+
+- P(X = k): Probability of getting exactly k successes.
+- P(X ≤ k): Probability of getting at most k successes.
+- Mean: Expected number of successes.
+- Variance: Variability of the distribution.
+- SD: Standard deviation.
+
+**Example:**
+
+Imagine flipping a fair coin 10 times and counting the number of heads.
+
+```text
+n = 10
+p = 0.5
+k = 5
+```
+
+Result:
+
+```text
+P(X = k) = 24.609375%
+P(X ≤ k) = 62.3046875%
+Mean = 5
+Variance = 2.5
+SD = 1.58113883008
+```
+
+The probability mass function is:
+
+```text
+P(X = k) =
+nCr * p^k * (1-p)^(n-k)
+```
+
+The mean and variance are:
+
+```text
+Mean = n * p
+
+Variance = n * p * (1-p)
+
+SD = sqrt(Variance)
+```
+
+The calculator supports up to 1000 trials, with p between 0 and 1.
+
+### Normal distribution:
+
+The Normal distribution describes a continuous, bell-shaped probability distribution.
+
+It is often used to model measurements and naturally varying quantities.
+
+There are four input fields:
+
+| Field | Meaning |
+|---|---|
+| Mean (μ) | Centre of the distribution |
+| Std. deviation (σ) | How spread out the distribution is |
+| Lower bound | Lower end of the interval |
+| Upper bound | Upper end of the interval |
+
+The calculator returns the probability that a normally distributed value falls between the lower and upper bounds.
+
+It also displays the corresponding z-scores.
+
+**Example:**
+
+For a standard normal distribution:
+
+```text
+Mean = 0
+Std. deviation = 1
+Lower bound = -1
+Upper bound = 1
+```
+
+Result:
+
+```text
+P(-1 ≤ X ≤ 1) = 68.2689472335%
+
+z(lower) = -1
+z(upper) = 1
+```
+
+This demonstrates the familiar result that approximately 68.27% of normally distributed values fall within one standard deviation of the mean.
+
+A z-score indicates how many standard deviations a value is away from the mean.
+
+Formula:
+
+```text
+z = (x - μ) / σ
+```
+
+The standard deviation must be greater than zero, and the lower bound cannot exceed the upper bound.
+
+The calculator uses a numerical approximation to calculate the Normal distribution's cumulative probability.
+
+### Poisson distribution:
+
+The Poisson distribution calculates the probability of a certain number of events occurring within a fixed interval, assuming events happen independently at a constant average rate.
+
+It is useful for modelling things such as:
+
+- Number of phone calls received in an hour.
+- Number of errors appearing in a fixed amount of data.
+- Number of arrivals at a location during a given period.
+
+There are two input fields:
+
+| Field | Meaning |
+|---|---|
+| Rate (λ) | Expected number of events in the interval |
+| Events (k) | Number of events being investigated |
+
+The calculator returns:
+
+- P(X = k): Probability of exactly k events.
+- P(X ≤ k): Probability of at most k events.
+- Mean: Expected number of events.
+- Variance: Variability of the distribution.
+- SD: Standard deviation.
+
+**Example:**
+
+Suppose a system receives an average of 2 events per hour.
+
+```text
+λ = 2
+k = 3
+```
+
+Result:
+
+```text
+P(X = k) = 18.0447044315%
+P(X ≤ k) = 85.7123460499%
+
+Mean = 2
+Variance = 2
+SD = 1.41421356237
+```
+
+The probability mass function is:
+
+```text
+P(X = k) = (e^-λ * λ^k) / k!
+```
+
+For a Poisson distribution:
+
+```text
+Mean = λ
+
+Variance = λ
+
+SD = sqrt(λ)
+```
+
+The rate λ cannot be negative. The calculator currently supports λ up to 1000 and k up to 1000.
+
+### Notes:
+
+- Probabilities can be entered as decimals or percentages, e.g. `0.25` or `25%`.
+- Probabilities must be between 0 and 1.
+- Counting inputs must be non-negative whole numbers.
+- Conditional probabilities can be undefined when their conditioning event has zero probability.
+- The normal distribution uses a numerical approximation, so its results may differ slightly from high-precision statistical software.
+- Calculations use JavaScript floating-point numbers, so extremely large values or very small probabilities are subject to normal floating-point precision limitations.
+- Undo and Redo restore the Probability calculator's input fields and update its displayed results.
+
+
+## Help tab:
+- At the top are some settings to configure how Compat-calc looks and behaves:
+  - Dark mode/light mode: Switches between a dark or light interface.
+  - Font size: Increase how small or big the text is.
+  - High contrast: Makes the content on the screen easier to differ.
+  - Larger answer displays: Increases the size of the answer box and the text inside it.
+  - Compact keypads: Makes the keypads smaller without changing the text size.
+  - Use RPN calculator: Converts the scientific calculator to a Reverse Polish Notation calculator. This is where the values are entered first then the mathematical operation is performed.
+
+- Below settings is the search bar with two checkboxes that control the behaviour of the search:
+  - Highlight text: Highlights any text it finds relevant to your search term.
+  - Hide irrelevant text: Only shows the blocks where your search term is relevant.
+  - You can enable them both to hide irrelevant blocks and also highlight text to find what you are searching for more quickly.
+
+
+
+# LICENSE Summary
+Copyright (C) 2026 super_user_goOSe
+
+Summary of the GNU General Public License version 3 (GPL-3.0)
+
+The GNU General Public License version 3 (GPL-3.0) is a copyleft
+software license. It lets people use, copy, modify, and distribute
+this software, including commercially, while preserving recipients’
+rights under the license.
+
+Some important requirements:
+
+- When distributing an unchanged source-code copy, keep the applicable
+  copyright, license, and no-warranty notices intact, and provide a
+  copy of the GPL with the program.
+- When distributing a modified source version, mark that you changed
+  it and give a relevant date. Distribute the covered work under the
+  GPL, and keep the required notices.
+- If you distribute the program in compiled or other non-source form,
+  you must also provide the corresponding source code by one of the
+  methods allowed by GPLv3. The corresponding source generally
+  includes the source needed to modify and rebuild the covered work.
+- You may charge for copies, support, or warranty protection. You may
+  not impose additional restrictions that take away recipients’
+  rights under the GPL.
+- GPLv3 has provisions addressing patents and, in certain cases where
+  software is supplied with a User Product, information needed to
+  install a modified version.
+- Using the program, or making changes only for private use, generally
+  does not require you to publish your changes. GPLv3 generally does
+  not require source disclosure merely because people use the program
+  over a network.
+
+Additional term under GPLv3 section 7(b):
+When redistributing this software, including modified versions,
+preserve the copyright notice above and the attribution to
+super_user_goOSe in the source code or appropriate legal notices.
+
+This is a summary, not the license. The complete GPL-3.0 text is in
+the [LICENSE](https://github.com/super-user-goOSe/compat-calc?tab=GPL-3.0-1-ov-file)
+file and governs the software.
+
+The software is provided without warranty as described in the GPL-3.0.
+See the full license for the applicable warranty terms
+[here](https://github.com/super-user-goOSe/compat-calc?tab=GPL-3.0-1-ov-file).
