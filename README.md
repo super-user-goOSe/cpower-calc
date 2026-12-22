@@ -1,88 +1,129 @@
-#Go-To
-
-
-
-<details>
-<summary><strong>Go to section</strong></summary>
-
-<div align="left">
-
-<blockquote>
-
-<a href="#compat-calc-introduction"><strong>Introduction</strong></a>
-
-<details>
-<summary><a href="#usage"><strong>Usage</strong></a></summary>
-
-<blockquote>
-
-<a href="#downloading">Downloading</a>
-
-<details>
-<summary><a href="#how-to-use">How to use</a></summary>
-
-<blockquote>
-
-<a href="#basics">Basics</a>
-
-<details>
-<summary><a href="#using-scientific-calculator">Using scientific calculator</a></summary>
-
-<blockquote>
-
-<a href="#shift-mode">Shift mode</a>
-
-<a href="#using-scientific-calculator-by-typing">Using by typing</a>
-
-</blockquote>
-</details>
-
-<details>
-<summary><a href="#using-algebra-calculator">Using algebra calculator</a></summary>
-
-<blockquote>
-
-<a href="#basics-1">Basics</a>
-
-</blockquote>
-</details>
-
-</blockquote>
-</details>
-
-</blockquote>
-</details>
-
-</blockquote>
-
+<div align="center">
+  <h3>TABLE OF CONTENTS</h3>
+  <sub>Navigate through the documentation</sub>
 </div>
+
+<p><a href="https://github.com/super-user-goOSe/compat-calc#compat-calc-introduction">Introduction</a></p>
+
+<p><a href="https://github.com/super-user-goOSe/compat-calc#screenshots">Screenshots</a></p>
+
+<details open>
+<summary><a href="https://github.com/super-user-goOSe/compat-calc#usage"><strong>Usage</strong></a></summary>
+
+<blockquote>
+
+<p><a href="https://github.com/super-user-goOSe/compat-calc#downloading">Downloading</a></p>
+
+<p><a href="https://github.com/super-user-goOSe/compat-calc#conversionpackaging">Conversion/packaging</a></p>
+
+<details>
+<summary><a href="https://github.com/super-user-goOSe/compat-calc#how-to-use">How to use</a></summary>
+
+<blockquote>
+
+<p><a href="https://github.com/super-user-goOSe/compat-calc#basics">Basics</a></p>
+
+<details>
+<summary><a href="https://github.com/super-user-goOSe/compat-calc#using-scientific-calculator">Using scientific calculator</a></summary>
+
+<blockquote>
+
+<p><a href="https://github.com/super-user-goOSe/compat-calc#shift-mode">Shift mode</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#using-scientific-calculator-by-typing">Using by typing</a></p>
+
+</blockquote>
 </details>
 
+<details>
+<summary><a href="https://github.com/super-user-goOSe/compat-calc#using-algebra-calculator">Using algebra calculator</a></summary>
+
+<blockquote>
+
+<p><a href="https://github.com/super-user-goOSe/compat-calc#basics-1">Basics</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#algebra-keypad-buttons">Keypad buttons</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#simplifying-expressions">Simplifying expressions</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#equation-solver-and-rearranger">Equation solver and rearranger</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#linear-equation-solver">Linear equation solver</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#quadratic-equation-solver">Quadratic equation solver</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#advanced-polynomial-tools">Polynomial tools</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#notes">Notes</a></p>
+
+</blockquote>
+</details>
+
+<details>
+<summary><a href="https://github.com/super-user-goOSe/compat-calc#using-time-calculator">Using time calculator</a></summary>
+
+<blockquote>
+
+<p><a href="https://github.com/super-user-goOSe/compat-calc#basics-2">Basics</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#time-input-format">Time input format</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#entering-time-values">Entering time values</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#automatic-normalisation">Automatic normalisation</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#time-units">Time units</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#time-keypad-buttons">Time keypad buttons</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#additional-time-buttons">Additional time buttons</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#basic-arithmetic">Basic arithmetic</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#powers">Powers</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#time-functions">Time functions</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#unit-conversions">Unit conversions</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#notes-1">Notes</a></p>
+
+</blockquote>
+</details>
+
+<details>
+<summary><a href="https://github.com/super-user-goOSe/compat-calc#using-ratio-calculator">Using ratio calculator</a></summary>
+
+<blockquote>
+
+<p><a href="https://github.com/super-user-goOSe/compat-calc#basics-3">Basics</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#ratio-keypad-buttons">Ratio keypad buttons</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#simplifying-ratios">Simplifying ratios</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#ratio-arithmetic">Ratio arithmetic</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#multi-part-ratio-arithmetic">Multi-part ratio arithmetic</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#scaling-ratios">Scaling ratios</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#shares">Shares</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#comparing-ratios">Comparing ratios</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#additional-functions">Additional functions</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#ratio-powers">Ratio powers</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#notes-2">Notes</a></p>
+
+</blockquote>
+</details>
+
+<details>
+<summary><a href="https://github.com/super-user-goOSe/compat-calc#using-probability-calculator">Using probability calculator</a></summary>
+
+<blockquote>
+
+<p><a href="https://github.com/super-user-goOSe/compat-calc#undo-and-redo">Undo and Redo</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#single-event">Single event</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#two-events">Two events</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#bayes-theorem">Bayes' theorem</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#permutations-and-combinations">Permutations and combinations</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#binomial-distribution">Binomial distribution</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#normal-distribution">Normal distribution</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#poisson-distribution">Poisson distribution</a></p>
+<p><a href="https://github.com/super-user-goOSe/compat-calc#notes-3">Notes</a></p>
+
+</blockquote>
+</details>
+
+<p><a href="https://github.com/super-user-goOSe/compat-calc#help-tab">Help tab</a></p>
+
+</blockquote>
+</details>
+
+</blockquote>
+</details>
+
+<p><a href="https://github.com/super-user-goOSe/compat-calc#license-summary">LICENSE Summary</a></p>
+
+<p><a href="https://github.com/super-user-goOSe/compat-calc#about">About</a></p>
 
 
-- [Introduction](https://github.com/super-user-goOSe/compat-calc#compat-calc-introduction)
-- [Usage](https://github.com/super-user-goOSe/compat-calc#usage)
-  - [Downloading](https://github.com/super-user-goOSe/compat-calc#downloading)
-  - [How to use](https://github.com/super-user-goOSe/compat-calc#how-to-use)
-    - [Basics](https://github.com/super-user-goOSe/compat-calc#basics)
-    - [Using scientific calculator](https://github.com/super-user-goOSe/compat-calc#using-scientific-calculator)
-      - [Shift mode](https://github.com/super-user-goOSe/compat-calc#shift-mode)
-      - [Using by typing](https://github.com/super-user-goOSe/compat-calc#using-scientific-calculator-by-typing)
-    - [Using algebra calculator](https://github.com/super-user-goOSe/compat-calc#using-algebra-calculator)
-      - [Basics](https://github.com/super-user-goOSe/compat-calc#basics-1)
-      - [Keypad buttons](https://github.com/super-user-goOSe/compat-calc#algebra-keypad-buttons)
-      - [Simplifying expressions](https://github.com/super-user-goOSe/compat-calc#simplifying-expressions)
-      - [Equation solver and rearranger](https://github.com/super-user-goOSe/compat-calc#equation-solver-and-rearranger)
-      - [Linear equation solver](https://github.com/super-user-goOSe/compat-calc#linear-equation-solver)
-      - [Quadratic equation solver](https://github.com/super-user-goOSe/compat-calc#quadratic-equation-solver)
-      - [Polynomial tools](https://github.com/super-user-goOSe/compat-calc#advanced-polynomial-tools)
-      - [Notes](https://github.com/super-user-goOSe/compat-calc#notes)
-    - [Using time calculator](https://github.com/super-user-goOSe/compat-calc#using-time-calculator)
-
-
-
-
-# compat-calc introduction.
+# Introduction.
 A very powerful calculator built to work on old devices, legacy browsers and E-ink readers. It is built using very old JavaScript and should be compatible with devices that use ES1 JS or newer. Either download it to run it offline, or open [this](https://) link to use it online. If you are looking for a modern version of this, go to [this](https://github.com/super-user-goOSe/mpower-calc) repo I made. (It's the same thing as this, except it looks nicer and is not as compatible with old devices). 
 
 The HTML file is known to be compatible with:
@@ -92,9 +133,13 @@ The HTML file is known to be compatible with:
 - ES3 JS (Or newer) devices.
 You can also download it in other formats too! (Listed below)
 
+
+#Screenshots
+
+
 # Usage
 ## Downloading:
-- Opening compat-calc is pretty easy, all you have to do is download the HTML file from the [releases page](https://github.com/super-user-goOSe/compat-calc/releases) and then run it.
+- Opening cpower-calc is pretty easy, all you have to do is download the HTML file from the [releases page](https://github.com/super-user-goOSe/compat-calc/releases) and then run it.
 - Alternatively, download the project as a zip file buy clicking the green "Code" button at the top of [this page](https://github.com/super-user-goOSe/compat-calc) and clicking "Download Zip". Once you have downloaded the source, extract it and open calculator.html.
 - If you want, you can also install the packaged and compiled versions from the [releases page](https://github.com/super-user-goOSe/compat-calc/releases). It includes:
   - APK (Android package file) to install as an app on android down to Android 1.0.
@@ -107,6 +152,9 @@ You can also download it in other formats too! (Listed below)
     - On Linux, run `uname -m` and if it returns "x86_64" - then you're using x64, and if it returns "i686" or "i386" then you are using x32. If it returns aarch64 or arm64 - you are using ARM64 architecture, and if it returns "armv7l" or "armv6l" then you are using ARM32.
     - On windows, you can check by going to Settings > System > About > System type or open powershell and run `$env:PROCESSOR_ARCHITECTURE`. If it returns "AMD64" - then you have an x64 processor, and if it returns x86, then you have a x32 processor. If it returns ARM64 - then you have an ARM64 processor, and if it returns ARM, you have an ARM32 processor.
     - Most, if not all phones and tables use an ARM processor (Most phones from 2013 and onward are 64 bit.)
+
+## Conversion/packaging:
+- You can use tools on the web, command line tools or GUI tools to convert the HTML file to whatever type you want (If it's not in the [releases page.](https://github.com/super-user-goOSe/compat-calc/releases)
 
 ## How to use
 ### Basics:
@@ -1992,23 +2040,26 @@ The rate λ cannot be negative. The calculator currently supports λ up to 1000 
 
 
 ## Help tab:
-- At the top are some settings to configure how Compat-calc looks and behaves:
+- At the top are some settings to configure how cmany-calc looks and behaves:
   - Dark mode/light mode: Switches between a dark or light interface.
   - Font size: Increase how small or big the text is.
   - High contrast: Makes the content on the screen easier to differ.
   - Larger answer displays: Increases the size of the answer box and the text inside it.
   - Compact keypads: Makes the keypads smaller without changing the text size.
   - Use RPN calculator: Converts the scientific calculator to a Reverse Polish Notation calculator. This is where the values are entered first then the mathematical operation is performed.
+  - Use tall buttons and dialogue boxes.
 
 - Below settings is the search bar with two checkboxes that control the behaviour of the search:
   - Highlight text: Highlights any text it finds relevant to your search term.
   - Hide irrelevant text: Only shows the blocks where your search term is relevant.
   - You can enable them both to hide irrelevant blocks and also highlight text to find what you are searching for more quickly.
 
+- Below the search bar is this whole README.md file so that you can read it offline and stay inside cpower-calc
+
 
 
 # LICENSE Summary
-Copyright (C) 2026 super_user_goOSe
+Copyright (C) 2026 super-user-goOSe
 
 Summary of the GNU General Public License version 3 (GPL-3.0)
 
@@ -2043,7 +2094,7 @@ Some important requirements:
 Additional term under GPLv3 section 7(b):
 When redistributing this software, including modified versions,
 preserve the copyright notice above and the attribution to
-super_user_goOSe in the source code or appropriate legal notices.
+super-user-goOSe in the source code or appropriate legal notices.
 
 This is a summary, not the license. The complete GPL-3.0 text is in
 the [LICENSE](https://github.com/super-user-goOSe/compat-calc?tab=GPL-3.0-1-ov-file)
@@ -2052,3 +2103,18 @@ file and governs the software.
 The software is provided without warranty as described in the GPL-3.0.
 See the full license for the applicable warranty terms
 [here](https://github.com/super-user-goOSe/compat-calc?tab=GPL-3.0-1-ov-file).
+
+--------------
+
+# About
+Released Version: v1.0.0
+
+Internal Version: v6.3.0
+
+Developer: [super_user_goOSe (su_goOSe)](https://www.github.com/super-user-goOSe)
+
+GitHub: [cpower-calc (Compatible, Powerful Calculator)](https://www.github.com/super-user-goOSe/cpower-calc)
+
+Date published: 22nd December 2026
+
+Copyright (c) 2026 super-user-goOSe
