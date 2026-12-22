@@ -1,3 +1,87 @@
+#Go-To
+
+
+
+<details>
+<summary><strong>Go to section</strong></summary>
+
+<div align="left">
+
+<blockquote>
+
+<a href="#compat-calc-introduction"><strong>Introduction</strong></a>
+
+<details>
+<summary><a href="#usage"><strong>Usage</strong></a></summary>
+
+<blockquote>
+
+<a href="#downloading">Downloading</a>
+
+<details>
+<summary><a href="#how-to-use">How to use</a></summary>
+
+<blockquote>
+
+<a href="#basics">Basics</a>
+
+<details>
+<summary><a href="#using-scientific-calculator">Using scientific calculator</a></summary>
+
+<blockquote>
+
+<a href="#shift-mode">Shift mode</a>
+
+<a href="#using-scientific-calculator-by-typing">Using by typing</a>
+
+</blockquote>
+</details>
+
+<details>
+<summary><a href="#using-algebra-calculator">Using algebra calculator</a></summary>
+
+<blockquote>
+
+<a href="#basics-1">Basics</a>
+
+</blockquote>
+</details>
+
+</blockquote>
+</details>
+
+</blockquote>
+</details>
+
+</blockquote>
+
+</div>
+</details>
+
+
+
+- [Introduction](https://github.com/super-user-goOSe/compat-calc#compat-calc-introduction)
+- [Usage](https://github.com/super-user-goOSe/compat-calc#usage)
+  - [Downloading](https://github.com/super-user-goOSe/compat-calc#downloading)
+  - [How to use](https://github.com/super-user-goOSe/compat-calc#how-to-use)
+    - [Basics](https://github.com/super-user-goOSe/compat-calc#basics)
+    - [Using scientific calculator](https://github.com/super-user-goOSe/compat-calc#using-scientific-calculator)
+      - [Shift mode](https://github.com/super-user-goOSe/compat-calc#shift-mode)
+      - [Using by typing](https://github.com/super-user-goOSe/compat-calc#using-scientific-calculator-by-typing)
+    - [Using algebra calculator](https://github.com/super-user-goOSe/compat-calc#using-algebra-calculator)
+      - [Basics](https://github.com/super-user-goOSe/compat-calc#basics-1)
+      - [Keypad buttons](https://github.com/super-user-goOSe/compat-calc#algebra-keypad-buttons)
+      - [Simplifying expressions](https://github.com/super-user-goOSe/compat-calc#simplifying-expressions)
+      - [Equation solver and rearranger](https://github.com/super-user-goOSe/compat-calc#equation-solver-and-rearranger)
+      - [Linear equation solver](https://github.com/super-user-goOSe/compat-calc#linear-equation-solver)
+      - [Quadratic equation solver](https://github.com/super-user-goOSe/compat-calc#quadratic-equation-solver)
+      - [Polynomial tools](https://github.com/super-user-goOSe/compat-calc#advanced-polynomial-tools)
+      - [Notes](https://github.com/super-user-goOSe/compat-calc#notes)
+    - [Using time calculator](https://github.com/super-user-goOSe/compat-calc#using-time-calculator)
+
+
+
+
 # compat-calc introduction.
 A very powerful calculator built to work on old devices, legacy browsers and E-ink readers. It is built using very old JavaScript and should be compatible with devices that use ES1 JS or newer. Either download it to run it offline, or open [this](https://) link to use it online. If you are looking for a modern version of this, go to [this](https://github.com/super-user-goOSe/mpower-calc) repo I made. (It's the same thing as this, except it looks nicer and is not as compatible with old devices). 
 
@@ -267,14 +351,16 @@ Result:
 
 ### Equation solver and rearranger:
 
-The Equation solver and rearranger allows you to solve an equation for a selected variable.
+The Equation solver allows you to solve an equation for a selected variable.
 
 1. Enter an equation in the main Algebra input box.
 2. Enter the variable you want to solve for in the **Solve for** field.
-3. Press **Solve / rearrange**.
+3. Press **Solve**.
 4. The result appears underneath the solver.
 
 The solver handles equations that are linear in the selected variable. Other variables can remain in the resulting expression.
+
+The rearranger allows you to rearrange a selected variable for it to be the subject.
 
 **Example 1 — Solving for x**
 
@@ -557,7 +643,7 @@ Because:
 = 11
 ```
 
-### Important notes:
+### Notes:
 
 - The main `=` button simplifies an expression; it does not automatically solve an equation. Use **Solve / rearrange** for that.
 - The equation solver currently handles equations linear in the selected variable.
