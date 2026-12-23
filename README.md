@@ -3,7 +3,7 @@
   <sub>Navigate through the documentation</sub>
 </div>
 
-<p><a href="https://github.com/super-user-goOSe/cpower-calc#compat-calc-introduction">Introduction</a></p>
+<p><a href="https://github.com/super-user-goOSe/cpower-calc#introduction">Introduction</a></p>
 
 <p><a href="https://github.com/super-user-goOSe/cpower-calc#screenshots">Screenshots</a></p>
 
