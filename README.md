@@ -2097,12 +2097,12 @@ preserve the copyright notice above and the attribution to
 super-user-goOSe in the source code or appropriate legal notices.
 
 This is a summary, not the license. The complete GPL-3.0 text is in
-the [LICENSE](https://github.com/super-user-goOSe/cpower-calc?tab=GPL-3.0-1-ov-file)
+the [LICENSE](https://github.com/super-user-goOSe/cpower-calc?tab=License-1-ov-file)
 file and governs the software.
 
 The software is provided without warranty as described in the GPL-3.0.
 See the full license for the applicable warranty terms
-[here](https://github.com/super-user-goOSe/cpower-calc?tab=GPL-3.0-1-ov-file).
+[here](https://github.com/super-user-goOSe/cpower-calc?tab=License-1-ov-file).
 
 --------------
 
