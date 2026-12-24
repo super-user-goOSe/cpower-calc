@@ -1,0 +1,26 @@
+# cpower-calc (Compatible, Powerful Calculator)
+
+> Offline-first, single-file scientific and symbolic calculator built in ES5 JavaScript and HTML for legacy devices, older browsers, and E-Ink e-readers (such as Kindle and Kobo). Zero external dependencies and zero telemetry.
+
+## Live Demo & Downloads
+- Interactive Web Demo: https://super-user-goose.github.io/cpower-calc/
+- GitHub Repository & Releases: https://github.com/super-user-goOSe/cpower-calc
+- Direct HTML Source (Raw): https://raw.githubusercontent.com/super-user-goOSe/cpower-calc/main/index.html
+
+## Documentation & License
+- Complete User Guide (GitHub Pages): https://super-user-goose.github.io/cpower-calc/HELP.md
+- Complete User Guide (Raw Text): https://raw.githubusercontent.com/super-user-goOSe/cpower-calc/main/HELP.md
+- Project Overview (GitHub Pages): https://super-user-goose.github.io/cpower-calc/README.md
+- GPL-3.0 License (Raw Text): https://raw.githubusercontent.com/super-user-goOSe/cpower-calc/main/LICENSE
+
+## Included Modules & Features
+- Scientific & RPN Calculator: Adjustable arbitrary precision from 34 up to 1,000 significant figures, Reverse Polish Notation (RPN) stack mode, and configurable exponentiation associativity.
+- Algebra & Polynomial Tools: Symbolic simplification, equation solving and formula rearranging, linear and quadratic equation solvers, plus polynomial expansion, factoring, differentiation, integration, and substitution (powered by ES5-transpiled Nerdamer).
+- Time Calculator: Duration arithmetic down to picoseconds (DDD:HH:MM:SS:mmm:μμμ:nnn:pppppp) with automatic overflow normalization and unit conversions (ps, ns, μs, ms, sec, min, hr, day).
+- Ratio & Probability Calculators: Multi-part ratio arithmetic, single/two-event probability, Bayes' theorem, permutations/combinations, and Binomial, Normal, and Poisson distributions.
+- Advanced Mathematics, Matrices & Statistics: Complex numbers, calculus, numerical matrices and vectors (Math.js 6.2.0), descriptive statistics, polynomial regression, and t-tests.
+- Units, Constants, Uncertainty & Bases: Physical constants, unit conversions, root-sum-square uncertainty and interval arithmetic, Unix timestamps, and number base conversions.
+- E-Ink & Legacy Accessibility: High-contrast mode, dark/light themes, adjustable font sizes, tall buttons, and compact keypads.
+
+## Related Projects
+- cpower-calc-lite (Legacy ES3 Edition): https://github.com/super-user-goOSe/cpower-calc-lite
