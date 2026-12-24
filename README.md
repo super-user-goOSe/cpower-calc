@@ -95,6 +95,7 @@ Main repo README.md: https://github.com/super-user-goOSe/cpower-calc/blob/main/R
 Main repo LICENSE: https://github.com/super-user-goOSe/cpower-calc/blob/main/LICENSE
 Main repo index.html: https://github.com/super-user-goOSe/cpower-calc/blob/main/index.html
 Main repo llms.txt: https://github.com/super-user-goOSe/cpower-calc/blob/main/
+Main repo sitemap.xml: https://github.com/super-user-goOSe/cpower-calc/refs/heads/main/sitemap.xml
 
 ### Live demo:
 Live demo: https://super-user-goose.github.io/cpower-calc/
@@ -103,6 +104,7 @@ Live demo README.md (Pure text): https://super-user-goose.github.io/cpower-calc/
 Live demo LICENSE (Pure text): https://super-user-goose.github.io/cpower-calc/LICENSE
 Live demo index.html (Pure text): https://super-user-goose.github.io/cpower-calc/index.html
 Live demo llms.txt (Pure text): https://super-user-goose.github.io/cpower-calc/llms.txt
+Live demo sitemap.xml: https://github.io/super-user-goOSe/cpower-calc/refs/heads/main/sitemap.xml
 
 
 ### Raw.githubusercontent:
@@ -111,6 +113,7 @@ README.md: https://raw.githubusercontent.com/super-user-goOSe/cpower-calc/refs/h
 LICENSE: https://raw.githubusercontent.com/super-user-goOSe/cpower-calc/refs/heads/main/LICENSE
 index.html: https://raw.githubusercontent.com/super-user-goOSe/cpower-calc/refs/heads/main/index.html
 llms.txt: https://raw.githubusercontent.com/super-user-goOSe/cpower-calc/refs/heads/main/llms.txt
+sitemap.xml: https://raw.githubusercontent.com/super-user-goOSe/cpower-calc/refs/heads/main/sitemap.xml
 
-### Other:
+### External:
 https://github.com/super-user-goOSe/cpower-calc-lite/
