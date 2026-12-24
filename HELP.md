@@ -235,6 +235,7 @@
 
 <p><a href="https://github.com/super-user-goOSe/cpower-calc/blob/main/HELP.md#about">About</a></p>
 # Introduction
+
 A powerful calculator built to work on older devices, legacy browsers and E-ink readers. It is built using ES5 JavaScript, but if your de. Either download it to run it offline, or open [this](https://) link to use it online. If you are looking for a modern version of this, go to [this](https://github.com/super-user-goOSe/mpower-calc) repo I made. (It's the same thing as this, except it looks nicer and is not as compatible with old devices and may more stable and powerful for devices that support newer JS). cpower-calc means "Compatible, Powerful Calculator" as it is compatible with a lot of devices/software and it has an abundant library of powerful features.
 
 The HTML file is designed for:
