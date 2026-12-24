@@ -1,7 +1,3 @@
-## Table of contents
-
-Select a section below to jump directly to it in the built-in Help viewer. Each link points to the matching heading rendered inside the app.
-
 <div align="center">
   <h3>TABLE OF CONTENTS</h3>
   <sub>Navigate through the documentation</sub>
