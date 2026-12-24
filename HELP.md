@@ -236,7 +236,7 @@
 <p><a href="https://github.com/super-user-goOSe/cpower-calc/blob/main/HELP.md#about">About</a></p>
 # Introduction
 
-A powerful calculator built to work on older devices, legacy browsers and E-ink readers. It is built using ES5 JavaScript, but if your de. Either download it to run it offline, or open [this](https://) link to use it online. If you are looking for a modern version of this, go to [this](https://github.com/super-user-goOSe/mpower-calc) repo I made. (It's the same thing as this, except it looks nicer and is not as compatible with old devices and may more stable and powerful for devices that support newer JS). cpower-calc means "Compatible, Powerful Calculator" as it is compatible with a lot of devices/software and it has an abundant library of powerful features.
+A powerful calculator built to work on older devices, legacy browsers and E-ink readers. It is built using ES5 JavaScript, but if your de. Either download it to run it offline, or open [this]([https://](https://super-user-goose.github.io/cpower-calc) link to use it online. If you are looking for a modern version of this, go to [this](https://github.com/super-user-goOSe/mpower-calc) repo I made. (It's the same thing as this, except it looks nicer and is not as compatible with old devices and may more stable and powerful for devices that support newer JS). cpower-calc means "Compatible, Powerful Calculator" as it is compatible with a lot of devices/software and it has an abundant library of powerful features.
 
 The HTML file is designed for:
 - E-readers with a browser that supports ES5 JavaScript and the required DOM features.
@@ -2853,5 +2853,5 @@ Copyright (C) 2026 super-user-goose
 
 The original idea and motivation to create this project was because I couldn't find an online calculator that was compatible with my old Kindle and a really old android tablet I had in a drawer somewhere. That project is at [cpower-calc-lite](https://github.com/super-user-goOSe/cpower-calc-lite). Then I had the thought "How far can I push it? How powerful can it really get?" so I thought of a bunch of powerful ideas, but then I remembered a very powerful calculator I had looked at a couple months before - Qalculate!. So I decided to look into its feature set and magpie a couple of ideas and implement them.
 
-If you actually read this whole help file, then I congratulate you because it is a tad bit long (2715 lines) and only meant as a reference to use the search function in cpower-calc. Anyway, now you know all about my app (Thank you for using it).
+If you actually read this whole help file, then I congratulate you because it is very long (~2850 lines) and only meant as a reference to use the search function in cpower-calc. Anyway, now you know all about my app (Thank you for using it).
 If you would like to support me, you can donate to me at buymeacoffee.com/su_goose
