@@ -24,3 +24,5 @@
 
 ## Related Projects
 - cpower-calc-lite (Legacy ES3 Edition): https://github.com/super-user-goOSe/cpower-calc-lite
+- mpower-calc (Modern UI and code to cpower-calc): https://github.com/super-user-goOSe/mpower-calc
+- mpower-calc-lite (Less feature rich version of mpower calc): https://github.com/super-user-goOSe/mpower-calc-lite
