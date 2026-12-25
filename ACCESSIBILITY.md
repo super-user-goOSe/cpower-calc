@@ -26,4 +26,4 @@ Accessibility features are tested in Vivaldi/Brave/Chromium/Firefox and Edge bro
 Advanced features may not be implemented like bundled Text To Speech (TTS)/Speach To Text (STT) or AI assistive technology
 
 ## Feedback and improvements
-If you would like to add improvements to ACCESSIBILITY.md and contribute, you can email me, open a pull request or an issue.
+If you would like to add improvements to ACCESSIBILITY.md and contribute, you can email me, or open an issue.
