@@ -9,13 +9,13 @@ Go to [releases](https://github.com/super-user-goOSe/cpower-calc/releases) and d
 
 
 # What's included
-- Scientific calculator (With a Reverse Polish Notation (RPN) mode that can be enables in Help > Settings > Use RPN mode).
+- Scientific calculator (With a Reverse Polish Notation (RPN) mode that can be enabled in Help > Settings > Use RPN mode).
 - Algebra calculator and simplifyer.
 - Time calculator
 - Ratio calculator
 - Units and constants calculator/converter
 - Probability calculator
-- 
+  
   And stuff for dealing with:
 - Advanced mathematics
 - Matricies/vectors
