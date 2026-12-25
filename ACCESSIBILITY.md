@@ -23,7 +23,7 @@ super-user-goOSe is the main lead at maintaining accessibility features and impl
 Accessibility features are tested in Vivaldi/Brave/Chromium/Firefox and Edge browsers to ensure compatibility. Anything that supports the correct version HTML/CSS/JS should be supported.
 
 ## Known limitations
-Advanced features may not be implemented like bundled Text To Speech (TTS)/Speach To Text (STT) or AI assistive technology
+Advanced features may not be implemented like bundled Text To Speech (TTS)/Speech To Text (STT) or AI assistive technology
 
 ## Feedback and improvements
 If you would like to add improvements to ACCESSIBILITY.md and contribute, you can email me, or open an issue.
