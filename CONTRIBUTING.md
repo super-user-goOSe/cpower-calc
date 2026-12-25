@@ -1,5 +1,5 @@
 You can contribute to cpower-calc-lite in many different ways.
-If you would like to just open an Issue as a bug report/feature request, go to [Issues](https://github.com/super-user-goOSe/cpower-calc/issues) and specify the problem/feature request, listing the required information:
+If you would like to just open an Issue as a bug report/feature request, go to [Issues](https://github.com/super-user-goOSe/cpower-calc-lite/issues) and specify the problem/feature request, listing the required information:
 
 **Bugs**
 - What your issue is
