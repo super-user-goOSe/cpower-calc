@@ -61,9 +61,9 @@ When distributing an unchanged source-code copy, keep the applicable copyright, 
 
 Additional term under GPLv3 section 7(b): When redistributing this software, including modified versions, preserve the copyright notice above and the attribution to super-user-goOSe in the source code or appropriate legal notices.
 
-This is a summary, not the license. The complete GPL-3.0 text is in the [LICENSE](https://github.com/super-user-goOSe/cpower-calc/tree/main#) file and governs the software.
+This is a summary, not the license. The complete GPL-3.0 text is in the [LICENSE](https://github.com/super-user-goOSe/cpower-calc/tree/main?tab=License-1-ov-file) file and governs the software.
 
-The software is provided without warranty as described in the GPL-3.0. See the full license for the applicable warranty terms [here](https://github.com/super-user-goOSe/cpower-calc/tree/main#).
+The software is provided without warranty as described in the GPL-3.0. See the full license for the applicable warranty terms [here](https://github.com/super-user-goOSe/cpower-calc/tree/main?tab=License-1-ov-file).(Near the bottom, in section 15. Disclaimer of Warranty.)
 
 
 # Notes
