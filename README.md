@@ -63,13 +63,13 @@ Additional term under GPLv3 section 7(b): When redistributing this software, inc
 
 This is a summary, not the license. The complete GPL-3.0 text is in the [LICENSE](https://github.com/super-user-goOSe/cpower-calc/tree/main#) file and governs the software.
 
-The software is provided without warranty as described in the GPL-3.0. See the full license for the applicable warranty terms [here](https://github.com/super-user-goOSe/cpower-calc-lite/tree/main#).
+The software is provided without warranty as described in the GPL-3.0. See the full license for the applicable warranty terms [here](https://github.com/super-user-goOSe/cpower-calc/tree/main#).
 
 
 # Notes
-- cpower-calc-lite may not receive many updates as it's already on its planned final version and it's designed for old devices that don't get updates any more. Bug patches will still be considered.
-- cpower-calc-lite may have bugs - if you encounter one, report it on the [issues](https://github.com/super-user-goOSe/cpower-calc-lite/issues) page with your OS, browser, browser version and other information.
-- cpower-calc-lite is very accurate/precise but should not be trusted fully with critical, medical or very important things as it is new, bugs haven't been reported yet and so it may experience slight mishaps/rounding issues could occur.
+- cpower-calc may not receive many updates as it's already on its planned final version and it's designed for old devices that don't get updates any more. Bug patches will still be considered.
+- cpower-calc may have bugs - if you encounter one, report it on the [issues](https://github.com/super-user-goOSe/cpower-calc/issues) page with your OS, browser, browser version and other information.
+- cpower-calc is very accurate/precise but should not be trusted fully with critical, medical or very important things as it is new, bugs haven't been reported yet and so it may experience slight mishaps/rounding issues could occur.
 
 
 # About
